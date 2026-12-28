@@ -9,5 +9,15 @@
   },
   "homepage": "https://nervewindow.com",
   "license": "MIT",
-  "privacyPolicyUrl": "https://nervewindow.com/legal/nervewindow-privacy/#ai-assistants"
+  "privacyPolicyUrl": "https://nervewindow.com/legal/nervewindow-privacy/#ai-assistants",
+  "supportUrl": "mailto:alex@alexzah.com",
+  "documentationUrl": "https://nervewindow.com/mcp/inner-child/docs/",
+  "termsOfServiceUrl": "https://nervewindow.com/legal/nervewindow-terms/",
+  "repository": "https://github.com/KaiZah-maker/inner-child-claude-plugin",
+  "keywords": [
+    "inner child",
+    "self-care",
+    "journal",
+    "personal growth"
+  ]
 }
