@@ -1,0 +1,12 @@
+{
+  "name": "inner-child-by-alex-zah",
+  "displayName": "Inner Child by Alex Zah",
+  "version": "1.0.0",
+  "description": "A First Contact Kit for your inner child",
+  "author": {
+    "name": "Alex Zah",
+    "url": "https://nervewindow.com"
+  },
+  "homepage": "https://nervewindow.com",
+  "license": "MIT"
+}
